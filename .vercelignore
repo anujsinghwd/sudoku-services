@@ -1,0 +1,9 @@
+# Vercel build cache
+.vercel
+
+# Don't deploy dev deps source files
+*.md
+docker-compose.yml
+
+# Local env
+.env
